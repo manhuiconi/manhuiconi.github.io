@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>琪琪电视剧在线_琪琪电视剧在线观看平台_琪琪电视剧在线免费追剧</title>
+<meta name="description" content="琪琪电视剧在线，提供高清电视剧在线观看与追剧服务，涵盖都市情感、悬疑推理、古装传奇等多类型剧集，每日更新，多端同步，随时随地畅看。">
+<meta name="keywords" content="琪琪电视剧在线,电视剧在线观看,追剧,高清剧集">
+<link rel="canonical" href="https://www.qiqidrama.example/">
+<meta property="og:title" content="琪琪电视剧在线">
+<meta property="og:description" content="琪琪电视剧在线，高清电视剧在线观看与追剧平台，每日更新，多端同步。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3f5bd9;
+  --brand-deep:#2b3fa8;
+  --brand-light:#e8ecfb;
+  --accent:#f0883e;
+  --ink:#1c2033;
+  --ink-soft:#4a5068;
+  --line:#dfe3ef;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,45,110,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:none;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.4rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .75rem;border-radius:9px;font-size:.93rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#2b3fa8 0%,#3f5bd9 45%,#6b7ff0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.22),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+  padding:3.2rem 0 3.4rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.3;margin:0 0 .9rem;font-weight:800}
+.hero p{color:#e6e9ff;margin:0 0 1.4rem;font-size:1.02rem;max-width:36rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.65rem 1.3rem;border-radius:11px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(240,136,62,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(240,136,62,.5);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.26);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div{font-size:.82rem;color:#cfd6ff}
+.hero-stats strong{display:block;font-size:1.4rem;color:#fff;font-weight:800}
+.hero-visual{
+  border-radius:18px;overflow:hidden;box-shadow:0 20px 46px rgba(14,24,80,.38);
+  border:1px solid rgba(255,255,255,.28);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* Sections */
+section{padding:3rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:0 0 .5rem;font-weight:800}
+.section-head p{margin:0;color:var(--ink-soft);max-width:52rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-light);padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;font-weight:700;
+}
+
+/* Feature grid */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(31,45,110,.16);border-color:#c8d2f7}
+.feature h3{margin:0 0 .5rem;font-size:1.05rem}
+.feature p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.feature .ico{
+  width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-deep);font-size:1.15rem;margin-bottom:.8rem;font-weight:800;
+}
+
+/* Filters */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-bottom:1.2rem;max-width:420px}
+.search-box input{
+  flex:1;padding:.55rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand)}
+.search-box button{
+  padding:.55rem 1rem;border-radius:10px;border:none;background:var(--brand);color:#fff;
+  font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-deep)}
+
+/* Drama cards */
+.drama-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.1rem}
+.drama{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.drama:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(31,45,110,.18)}
+.drama-cover{position:relative;overflow:hidden;background:#e9edf9}
+.drama-cover img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.drama:hover .drama-cover img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(28,32,51,.82);color:#fff;
+  font-size:.72rem;padding:.18rem .55rem;border-radius:999px;letter-spacing:.03em;
+}
+.badge.hot{background:var(--accent)}
+.drama-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.drama-body h3{margin:0;font-size:1.02rem;font-weight:700}
+.drama-meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:.5rem;flex-wrap:wrap}
+.drama-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.drama-tags{display:flex;gap:.35rem;flex-wrap:wrap}
+.tag{font-size:.74rem;background:var(--brand-light);color:var(--brand-deep);padding:.14rem .5rem;border-radius:6px}
+.card-actions{display:flex;gap:.5rem;margin-top:.9rem}
+.mini-btn{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:9px;padding:.45rem .4rem;font-size:.84rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn:active{transform:scale(.96)}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.liked{background:#fff0e6;border-color:var(--accent);color:#b9530f}
+.empty-tip{color:var(--ink-soft);font-size:.95rem;padding:1rem 0}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;
+  align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(135deg,#2b3fa8,#4a64e0);
+  color:#fff;border-radius:18px;padding:2.2rem 1.6rem;text-align:center;box-shadow:0 14px 34px rgba(31,45,110,.28);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.75rem)}
+.cta-band p{margin:0 0 1.3rem;color:#dfe4ff}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+
+/* Footer */
+.site-footer{background:#1c2033;color:#b6bbd0;padding:2.4rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.87rem;line-height:1.9}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#c7cce4}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #2c3149;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8d93ad;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:#1c2033;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(43,63,168,.4);display:none;place-items:center;z-index:100;
+}
+.back-top.show{display:grid}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0}
+  .hero-visual{order:-1}
+  .hero-visual img{aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;width:100%;flex-direction:column;gap:.15rem;
+    padding:.4rem 0 .7rem;border-top:1px solid var(--line);margin-top:.4rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem}
+  section{padding:2.2rem 0}
+  .drama-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+  .drama-body h3{font-size:.95rem}
+  .drama-body p{font-size:.85rem}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{max-width:100%}
+}
+@media (max-width:480px){
+  .hero-stats{gap:1rem}
+  .drama-grid{grid-template-columns:1fr}
+  .card-actions{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"琪琪电视剧在线",
+  "url":"https://www.qiqidrama.example/",
+  "description":"琪琪电视剧在线，提供高清电视剧在线观看与追剧服务，涵盖都市情感、悬疑推理、古装传奇等多类型剧集。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.qiqidrama.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"琪琪电视剧在线",
+  "logo":"https://www.qiqidrama.example/logo.png",
+  "url":"https://www.qiqidrama.example/",
+  "description":"专注中文剧集的在线观看与追剧平台，每日更新，多端同步。"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">琪琪<span>电视剧在线</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#hot" class="active">热播剧集</a>
+      <a href="#features">观看优势</a>
+      <a href="#library">剧集库</a>
+      <a href="#howto">追剧指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="hero-title">琪琪电视剧在线：高清剧集随时追，精彩好剧一屏看</h1>
+        <p>琪琪电视剧在线聚合都市情感、悬疑推理、古装传奇、青春校园等热门类型，剧集每日更新，播放清晰流畅，手机、平板、电脑多端同步，让每一次追剧都轻松省心。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入剧集库</a>
+          <a class="btn btn-ghost" href="#howto">追剧指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3200+</strong>在线剧集</div>
+          <div><strong>每日</strong>持续更新</div>
+          <div><strong>12</strong>剧情分类</div>
+          <div><strong>4</strong>端同步观看</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="客厅电视屏幕播放电视剧的画面，体现琪琪电视剧在线的家庭观影场景" width="900" height="675" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- 热播推荐 -->
+  <section id="hot" aria-labelledby="hot-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">本周热播</span>
+        <h2 id="hot-title">琪琪电视剧在线本周热度榜</h2>
+        <p>结合近七日播放量与观众讨论热度，琪琪电视剧在线为剧迷整理本期推荐片单。榜单每周更新，覆盖长剧、短剧与季播剧，方便快速找到值得投入时间的作品。</p>
+      </div>
+      <div class="drama-grid" id="hotGrid">
+        <article class="drama">
+          <div class="drama-cover">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="都市夜景中的城市天际线，对应都市情感剧《长夜有光》的场景" width="600" height="375" loading="lazy">
+            <span class="badge hot">热度 TOP1</span>
+          </div>
+          <div class="drama-body">
+            <h3>长夜有光</h3>
+            <div class="drama-meta"><span>都市情感</span><span>全 36 集</span><span>已完结</span></div>
+            <p>讲述两位职场女性在项目竞争中彼此成就的成长故事，节奏稳健，人物立体。</p>
+            <div class="drama-tags"><span class="tag">职场</span><span class="tag">成长</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="1284" type="button">👍 点赞 <span class="like-count">1284</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama">
+          <div class="drama-cover">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="雾中山岭与湖泊，对应悬疑推理剧《雾港来信》的阴郁氛围" width="600" height="375" loading="lazy">
+            <span class="badge hot">悬疑高分</span>
+          </div>
+          <div class="drama-body">
+            <h3>雾港来信</h3>
+            <div class="drama-meta"><span>悬疑推理</span><span>全 24 集</span><span>已完结</span></div>
+            <p>一封迟到二十年的信引出一桩旧案，双线叙事层层反转，适合喜欢推理的观众。</p>
+            <div class="drama-tags"><span class="tag">推理</span><span class="tag">悬疑</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="962" type="button">👍 点赞 <span class="like-count">962</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama">
+          <div class="drama-cover">
+            <img src="https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=600&q=70" alt="传统建筑屋檐剪影，对应古装传奇剧《春和渡》的古韵韵味" width="600" height="375" loading="lazy">
+            <span class="badge">古装传奇</span>
+          </div>
+          <div class="drama-body">
+            <h3>春和渡</h3>
+            <div class="drama-meta"><span>古装传奇</span><span>全 42 集</span><span>连载中</span></div>
+            <p>江南商埠的家族变迁与少年担当，服化道考究，配乐细腻，适合家庭共看。</p>
+            <div class="drama-tags"><span class="tag">古装</span><span class="tag">家族</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="735" type="button">👍 点赞 <span class="like-count">735</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看优势 -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台能力</span>
+        <h2 id="features-title">为什么选择琪琪电视剧在线</h2>
+        <p>从清晰度、加载速度到跨端记录，琪琪电视剧在线围绕“看得清、找得到、接着看”三件事打磨体验，让追剧不再依赖反复搜索。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico">清</div>
+          <h3>高清画质自适应</h3>
+          <p>根据网络状况自动切换清晰度，弱网环境也能稳定播放，画面细节不丢失。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">快</div>
+          <h3>秒开与预加载</h3>
+          <p>剧集页面对资源做分层加载，点开即播，切集时自动预载下一集片头。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">记</div>
+          <h3>观看进度云同步</h3>
+          <p>换设备继续观看，播放记录、收藏列表与字幕偏好一并保留，不必从头找起。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">找</div>
+          <h3>分类与标签检索</h3>
+          <p>按题材、年份、集数、完结状态筛选，也能通过检索框快速定位具体剧名。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">适</div>
+          <h3>多尺寸屏幕适配</h3>
+          <p>页面采用流式布局与弹性网格，手机竖屏、平板横屏、桌面宽屏均能舒适浏览。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">新</div>
+          <h3>每日更新提醒</h3>
+          <p>剧集更新后集中呈现于更新列表，收藏的剧集会优先展示最新集数信息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 剧集库 -->
+  <section id="library" aria-labelledby="library-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">剧集库</span>
+        <h2 id="library-title">琪琪电视剧在线剧集分类检索</h2>
+        <p>按题材标签浏览，或直接输入剧名关键词筛选。筛选结果即时反馈，方便在较短时间锁定想看的作品。</p>
+      </div>
+
+      <form class="search-box" id="searchForm" role="search" aria-label="剧集搜索">
+        <input type="search" id="searchInput" placeholder="输入剧名或题材，例如：悬疑、成长" aria-label="输入剧名或题材关键词">
+        <button type="submit">搜索</button>
+      </form>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="题材筛选">
+        <button class="filter-btn active" data-cat="all" type="button">全部</button>
+        <button class="filter-btn" data-cat="都市" type="button">都市情感</button>
+        <button class="filter-btn" data-cat="悬疑" type="button">悬疑推理</button>
+        <button class="filter-btn" data-cat="古装" type="button">古装传奇</button>
+        <button class="filter-btn" data-cat="青春" type="button">青春校园</button>
+        <button class="filter-btn" data-cat="年代" type="button">年代史诗</button>
+      </div>
+
+      <div class="drama-grid" id="libraryGrid">
+        <article class="drama" data-cat="都市" data-keywords="长夜有光 都市 职场 情感 成长">
+          <div class="drama-cover">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=70" alt="现代写字楼玻璃幕墙，对应都市剧《长夜有光》的职场背景" width="600" height="375" loading="lazy">
+            <span class="badge">已完结</span>
+          </div>
+          <div class="drama-body">
+            <h3>长夜有光</h3>
+            <div class="drama-meta"><span>都市情感</span><span>全 36 集</span></div>
+            <p>女性视角下的职场与友情，叙事克制，台词扎实，适合通勤时段连续观看。</p>
+            <div class="drama-tags"><span class="tag">都市</span><span class="tag">成长</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="1284" type="button">👍 点赞 <span class="like-count">1284</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="悬疑" data-keywords="雾港来信 悬疑 推理 双线叙事">
+          <div class="drama-cover">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=600&q=70" alt="海岸礁石与雾气，对应悬疑剧《雾港来信》的海港场景" width="600" height="375" loading="lazy">
+            <span class="badge">已完结</span>
+          </div>
+          <div class="drama-body">
+            <h3>雾港来信</h3>
+            <div class="drama-meta"><span>悬疑推理</span><span>全 24 集</span></div>
+            <p>节奏紧凑的推理剧，线索埋设自然，适合喜欢边看边推敲的观众。</p>
+            <div class="drama-tags"><span class="tag">悬疑</span><span class="tag">推理</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="962" type="button">👍 点赞 <span class="like-count">962</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="古装" data-keywords="春和渡 古装 家族 江南 传奇">
+          <div class="drama-cover">
+            <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=600&q=70" alt="江南水乡与水岸屋舍，对应古装剧《春和渡》的商埠水乡设定" width="380" height="380" loading="lazy">
+            <span class="badge">连载中</span>
+          </div>
+          <div class="drama-body">
+            <h3>春和渡</h3>
+            <div class="drama-meta"><span>古装传奇</span><span>全 42 集</span></div>
+            <p>江南商埠的家族故事，展现少年人的责任与选择，服饰与外景颇具质感。</p>
+            <div class="drama-tags"><span class="tag">古装</span><span class="tag">家族</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="735" type="button">👍 点赞 <span class="like-count">735</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="青春" data-keywords="那年操场 青春 校园 成长 友情">
+          <div class="drama-cover">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=600&q=70" alt="校园教室与课桌，对应青春校园剧《那年操场》的校园生活" width="600" height="375" loading="lazy">
+            <span class="badge">新上线</span>
+          </div>
+          <div class="drama-body">
+            <h3>那年操场</h3>
+            <div class="drama-meta"><span>青春校园</span><span>全 20 集</span></div>
+            <p>记录高中三年的日常与情谊，节奏明快，适合轻松下饭时观看。</p>
+            <div class="drama-tags"><span class="tag">青春</span><span class="tag">校园</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="588" type="button">👍 点赞 <span class="like-count">588</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="年代" data-keywords="长河旧影 年代 史诗 家国 变迁">
+          <div class="drama-cover">
+            <img src="https://images.unsplash.com/photo-1517021897933-0e0319cfbc28?auto=format&fit=crop&w=600&q=70" alt="老城街巷与旧式建筑，对应年代史诗剧《长河旧影》的时代背景" width="600" height="375" loading="lazy">
+            <span class="badge">高分口碑</span>
+          </div>
+          <div class="drama-body">
+            <h3>长河旧影</h3>
+            <div class="drama-meta"><span>年代史诗</span><span>全 46 集</span></div>
+            <p>跨越三十年的家族变迁，以小人物视角观察时代，叙事沉稳厚重。</p>
+            <div class="drama-tags"><span class="tag">年代</span><span class="tag">史诗</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="1105" type="button">👍 点赞 <span class="like-count">1105</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama" data-cat="悬疑" data-keywords="无声证词 悬疑 法医 推理 单元剧">
+          <div class="drama-cover">
+            <img src="https://images.unsplash.com/photo-1533558701576-23c45e76f770?auto=format&fit=crop&w=600&q=70" alt="实验室显微观察场景，对应悬疑剧《无声证词》的法医题材" width="600" height="375" loading="lazy">
+            <span class="badge">单元剧</span>
+          </div>
+          <div class="drama-body">
+            <h3>无声证词</h3>
+            <div class="drama-meta"><span>悬疑推理</span><span>全 30 集</span></div>
+            <p>以法医视角切入的单元叙事，每集一案，节奏利落，推理链条清晰。</p>
+            <div class="drama-tags"><span class="tag">悬疑</span><span class="tag">单元剧</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-base="874" type="button">👍 点赞 <span class="like-count">874</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的剧集，试试更换题材标签或输入其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- 追剧指南 -->
+  <section id="howto" aria-labelledby="howto-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">追剧指南</span>
+        <h2 id="howto-title">在琪琪电视剧在线开启追剧的四步</h2>
+        <p>无需复杂设置，按下面的步骤即可完成浏览、筛选与收藏。若使用多台设备，登录同一账号的观看记录会自动同步。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>浏览与筛选</h3>
+          <p>在剧集库中选择题材标签，或输入剧名关键词，系统即时呈现匹配结果。</p>
+        </div>
+        <div class="step">
+          <h3>查看剧集信息</h3>
+          <p>进入剧集页了解剧情简介、集数、更新状态与观众口碑，再决定是否开追。</p>
+        </div>
+        <div class="step">
+          <h3>加入收藏</h3>
+          <p>点击收藏按钮把剧集加入个人清单，更新时会在更新列表优先展示。</p>
+        </div>
+        <div class="step">
+          <h3>多端续看</h3>
+          <p>晚间用电视大屏观看，通勤路上用手机续看，播放进度自动衔接。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于琪琪电视剧在线的常见疑问</h2>
+        <p>整理观众在使用过程中经常问到的问题，帮助快速了解平台功能与使用方式。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">琪琪电视剧在线的剧集更新频率如何？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">平台剧集每日更新，连载中的剧集会在更新列表集中呈现最新集数，收藏过的剧集将优先展示，便于第一时间发现新内容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在不同设备上观看会保留进度吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">会保留。登录同一账号后，播放进度、收藏列表与字幕偏好会同步到手机、平板与电脑端，换设备时可以接着上次的位置继续观看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网络不稳定时画面会卡顿吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">播放器支持清晰度自适应切换，网络波动时会自动下调码率保证连续播放；网络恢复后再切回高清，尽量减少等待与中断。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到特定题材的剧集？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">在剧集库使用题材标签筛选，或直接输入剧名、题材关键词进行检索。筛选与搜索均为即时反馈，结果会立刻显示在下方列表。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">能否查看已完结剧集的完整集数？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。剧集卡片上会标注“已完结”或“连载中”以及总集数，已完结作品可直接查看完整集数列表，方便一次连续看完。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="cta-title">随时打开琪琪电视剧在线，把想看的剧集放进收藏</h2>
+        <p>选好题材，收藏心仪剧集，让每次打开都有新内容等你发现。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#library">浏览剧集库</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>琪琪电视剧在线</h4>
+        <p>中文剧集在线观看与追剧平台，覆盖都市情感、悬疑推理、古装传奇等多元题材，每日更新，多端同步。</p>
+      </div>
+      <div>
+        <h4>热门栏目</h4>
+        <ul>
+          <li><a href="#hot">本周热播榜</a></li>
+          <li><a href="#features">观看优势</a></li>
+          <li><a href="#library">剧集分类库</a></li>
+          <li><a href="#howto">追剧指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材导航</h4>
+        <ul>
+          <li><a href="#library">都市情感剧</a></li>
+          <li><a href="#library">悬疑推理剧</a></li>
+          <li><a href="#library">古装传奇剧</a></li>
+          <li><a href="#library">青春校园剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#howto">使用指南</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 琪琪电视剧在线 版权所有</span>
+      <span>内容持续更新，剧集信息以平台展示为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function () {
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  mainNav.addEventListener("click", function (e) {
+    if (e.target.tagName === "A" && window.innerWidth <= 768) {
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll("a"));
+  var sections = navLinks.map(function (a) {
+    var id = a.getAttribute("href").slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          navLinks.forEach(function (a) {
+            a.classList.toggle("active", a.getAttribute("href") === "#" + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    sections.forEach(function (s) { io.observe(s); });
+  }
+
+  // Toast
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove("show");
+    }, 2000);
+  }
+
+  // 剧集库筛选 + 搜索
+  var libraryGrid = document.getElementById("libraryGrid");
+  var cards = Array.prototype.slice.call(libraryGrid.querySelectorAll(".drama"));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll(".filter-btn"));
+  var searchForm = document.getElementById("searchForm");
+  var searchInput = document.getElementById("searchInput");
+  var emptyTip = document.getElementById("emptyTip");
+  var currentCat = "all";
+  var currentQuery = "";
+
+  function applyFilter() {
+    var q = currentQuery.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var cat = card.getAttribute("data-cat") || "";
+      var kws = (card.getAttribute("data-keywords") || "").toLowerCase();
+      var title = card.querySelector("h3").textContent.toLowerCase();
+      var catOk = (currentCat === "all") || (cat === currentCat);
+      var qOk = (!q) || kws.indexOf(q) > -1 || title.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? "" : "none";
+      if (show) { visible++; }
+    });
+    emptyTip.hidden = visible > 0;
+    if (q && visible > 0) {
+      showToast("已为你筛选出 " + visible + " 部相关剧集");
+    } else if (q && visible === 0) {
+      showToast("未找到匹配剧集，请更换关键词");
+    }
+  }
+
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      filterBtns.forEach(function (b) { b.classList.remove("active"); });
+      btn.classList.add("active");
+      currentCat = btn.getAttribute("data-cat");
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    currentQuery = searchInput.value;
+    applyFilter();
+  });
+  searchInput.addEventListener("input", function () {
+    currentQuery = searchInput.value;
+    applyFilter();
+  });
+
+  // 点赞 & 收藏（事件委托）
+  document.addEventListener("click", function (e) {
+    var likeBtn = e.target.closest(".like-btn");
+    if (likeBtn) {
+      var base = parseInt(likeBtn.getAttribute("data-base"), 10) || 0;
+      var countEl = likeBtn.querySelector(".like-count");
+      var liked = likeBtn.classList.toggle("liked");
+      var cur = parseInt(countEl.textContent, 10) || base;
+      countEl.textContent = liked ? cur + 1 : Math.max(base, cur - 1);
+      likeBtn.firstChild.nodeValue = liked ? "💖 已赞 " : "👍 点赞 ";
+      showToast(liked ? "感谢点赞，已记录你的喜好" : "已取消点赞");
+      return;
+    }
+    var favBtn = e.target.closest(".fav-btn");
+    if (favBtn) {
+      var on = favBtn.classList.toggle("active");
+      favBtn.textContent = on ? "★ 已收藏" : "☆ 收藏";
+      showToast(on ? "已加入收藏，更新时优先提醒" : "已从收藏中移除");
+      return;
+    }
+    var faqQ = e.target.closest(".faq-q");
+    if (faqQ) {
+      var item = faqQ.parentElement;
+      var isOpen = item.classList.contains("open");
+      document.querySelectorAll(".faq-item").forEach(function (it) {
+        it.classList.remove("open");
+        it.querySelector(".faq-q").setAttribute("aria-expanded", "false");
+      });
+      if (!isOpen) {
+        item.classList.add("open");
+        faqQ.setAttribute("aria-expanded", "true");
+      }
+    }
+  });
+
+  // 复制链接
+  var shareBtn = document.getElementById("shareBtn");
+  shareBtn.addEventListener("click", function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast("页面链接已复制，快去分享吧");
+      }, function () {
+        showToast("复制失败，请手动复制地址栏链接");
+      });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = url;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast("页面链接已复制，快去分享吧");
+      } catch (err) {
+        showToast("复制失败，请手动复制地址栏链接");
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById("backTop");
+  window.addEventListener("scroll", function () {
+    backTop.classList.toggle("show", window.scrollY > 520);
+  }, { passive: true });
+  backTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+})();
+</script>
+</body>
+</html>
